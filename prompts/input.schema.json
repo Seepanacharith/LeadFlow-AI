@@ -1,0 +1,162 @@
+{
+  "$defs": {
+    "Instagram": {
+      "properties": {
+        "source": {
+          "const": "instagram",
+          "title": "Source",
+          "type": "string"
+        },
+        "message_id": {
+          "pattern": "^[a-zA-Z0-9_:-]{1,80}$",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "sender": {
+          "$ref": "#/$defs/Sender"
+        },
+        "text": {
+          "maxLength": 750,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "message_id",
+        "sender",
+        "text"
+      ],
+      "title": "Instagram",
+      "type": "object"
+    },
+    "Sender": {
+      "additionalProperties": false,
+      "properties": {
+        "email": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Email"
+        },
+        "phone": {
+          "anyOf": [
+            {
+              "maxLength": 24,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phone"
+        },
+        "handle": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9_.]{1,45}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Handle"
+        }
+      },
+      "title": "Sender",
+      "type": "object"
+    },
+    "WebFields": {
+      "additionalProperties": false,
+      "properties": {
+        "email": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Email"
+        },
+        "phone": {
+          "anyOf": [
+            {
+              "maxLength": 24,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phone"
+        },
+        "enquiry": {
+          "maxLength": 750,
+          "minLength": 1,
+          "title": "Enquiry",
+          "type": "string"
+        }
+      },
+      "required": [
+        "enquiry"
+      ],
+      "title": "WebFields",
+      "type": "object"
+    },
+    "Website": {
+      "properties": {
+        "source": {
+          "const": "website",
+          "title": "Source",
+          "type": "string"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_:-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "form": {
+          "$ref": "#/$defs/WebFields"
+        }
+      },
+      "required": [
+        "source",
+        "event_id",
+        "form"
+      ],
+      "title": "Website",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "instagram": "#/$defs/Instagram",
+      "website": "#/$defs/Website"
+    },
+    "propertyName": "source"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Website"
+    },
+    {
+      "$ref": "#/$defs/Instagram"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "need": {
+      "anyOf": [
+        {
+          "enum": [
+            "website",
+            "chatbot",
+            "mobile app",
+            "CRM",
+            "SEO",
+            "automation"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Need"
+    },
+    "buying": {
+      "title": "Buying",
+      "type": "boolean"
+    },
+    "inr": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Inr"
+    },
+    "days": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Days"
+    },
+    "decision_maker": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Decision Maker"
+    },
+    "company": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Company"
+    },
+    "location": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Location"
+    }
+  },
+  "required": [
+    "need",
+    "buying",
+    "inr",
+    "days",
+    "decision_maker",
+    "company",
+    "location"
+  ],
+  "title": "Facts",
+  "type": "object"
+}

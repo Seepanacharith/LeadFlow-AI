@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.sqlite*
+*.gguf
+node_modules/
+.DS_Store
+.runs/
+*.errors.jsonl
+*.part
