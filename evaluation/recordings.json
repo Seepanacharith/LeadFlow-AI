@@ -1,0 +1,650 @@
+{
+  "06936648b3ce7e598a33d8ac5ca5ec509a25ba1deb993b0a817ca68093ac84e1": {
+    "need": "website",
+    "buying": true,
+    "inr": 80000,
+    "days": 14,
+    "decision_maker": true,
+    "company": "Coral Studio",
+    "location": "Vizag"
+  },
+  "6d5b768fc3c407c5f36a82c446bad6fbb2d5a1828bc970cb8055137d721cfda5": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "0ac34dab005e5cfe4f953ec2891f2e2e89d28e232776a97a0d02d034fac424d0": {
+    "need": null,
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "2d7af729aa6b8cc82bae734352a5149e59a2b4661c49e1ea32a67314c55491b5": {
+    "need": "CRM",
+    "buying": true,
+    "inr": 95000,
+    "days": 10,
+    "decision_maker": true,
+    "company": "Kite Labs",
+    "location": "Chennai"
+  },
+  "4e304dec4b79366145d0662908d680377bc50536ba7e91873ba6cfe2f70d353c": {
+    "need": "mobile app",
+    "buying": true,
+    "inr": 120000,
+    "days": 28,
+    "decision_maker": true,
+    "company": "Cedar Arts",
+    "location": "Tuni"
+  },
+  "e44b7bba536d7239e5b5b1e1cd873a9a58e9509e342f42966b43471a0327d0a6": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": 60000,
+    "days": 15,
+    "decision_maker": true,
+    "company": "Cloud Clinic",
+    "location": "Pune"
+  },
+  "cbef7abaddad057614db61eae5ce52efe4687d3eaf58c252b29760189ef2c68b": {
+    "need": "SEO",
+    "buying": true,
+    "inr": 35000,
+    "days": 7,
+    "decision_maker": true,
+    "company": null,
+    "location": "Mumbai"
+  },
+  "598725d896024c691fec41c0cf429da6ac2f4e4b9c95f764f22abd700c5e6f3d": {
+    "need": "automation",
+    "buying": true,
+    "inr": 200000,
+    "days": 21,
+    "decision_maker": true,
+    "company": "Orbit Foods",
+    "location": "Delhi"
+  },
+  "6e07dfac1441554a2076df86f173f988da0c3253f1f8390b97711c731deb9464": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": "Kakinada"
+  },
+  "ccd1b47e64169f55af96bae0e1bf9365cfdd2f76e89a34b36d6b24d1d516da0c": {
+    "need": "CRM",
+    "buying": true,
+    "inr": 50000,
+    "days": null,
+    "decision_maker": false,
+    "company": null,
+    "location": null
+  },
+  "b665145aa4added9d74dc4b614a0fcc7479d3d5251b0fdb43a928a8c608c12d7": {
+    "need": "mobile app",
+    "buying": true,
+    "inr": null,
+    "days": 90,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "053300ac5dc307225e839b5007314de18df8c26a9bc1824cfb300bd1b2d88ae1": {
+    "need": "SEO",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": true,
+    "company": "Harbor Press",
+    "location": null
+  },
+  "56583ac7cb295ac1abc61eb9cc6d9bc833308c9557c1f003ed5c7f337cd58175": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "2fb22ac337e7256664b6b79a59341e35049bcae872ef6e07a49668b4d6035ec5": {
+    "need": "chatbot",
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "96de8511a91d62195c2c2fe482bc2b03e87ba4e4fc5c90c96f82bdfd782cb882": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "d1d823d67ca6cb473449d212bb48dee0edf5d45690d218356c58b937495fca2c": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "8c4374ae96720333f59f9cf8b91fb33fab5dc3f440c00c5f10a537ab0cb6343a": {
+    "need": null,
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "134fd4ef41fb4d46a1959929f2ec793359f7be2d849237a3a3c52b7760e95ad1": {
+    "need": "CRM",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "c12739795e3ab740538a82192a058e01fbda7d56dadebd50794365d121031ce7": {
+    "need": null,
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "5e1d010859325a82510df85f1cc13e5e786f85250cedab40c4725d184c14fccb": {
+    "need": null,
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "d4e763ac3c473bb784760153ee8141164c099f7d0625bd590709a5618ba3ea76": {
+    "need": null,
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "8aca70fefc73e8ca16fe0df02a752144edb3f01773d5a1172cb31bb106ba905a": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "3d14d7a6bda83d32634d6c74ed69ee3be3cfa13548098a196061ee9c1bb17133": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": 28,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "2fbc8125b3de2a1a0289dbda6e054a3e9e3809e79ef430ac7f8e037036d39288": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "1dd0112201a40d9f4cd12879082eb02af169c39aad1f75a7de7f628993e2289a": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "653798bce1923087a5eee01cb07cf6ac1face368601f6ff308f4acd10ca7e4a5": {
+    "need": "chatbot",
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "2ff35799b6301eb5989e6da40b89501b4f05e0b2aac66c927ca67b84e5f92e9c": {
+    "need": "website",
+    "buying": true,
+    "inr": 45000,
+    "days": 12,
+    "decision_maker": true,
+    "company": null,
+    "location": null
+  },
+  "12e98aa440f61b56764ca6795130ca7a6ad4a0f60c8f6e661eaf5028926f1cf9": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "36dec6a8c372223356ad6de17251b7e2ce24941aa56412963eb1be4fcd2eb9bd": {
+    "need": "website",
+    "buying": true,
+    "inr": 65000,
+    "days": 20,
+    "decision_maker": true,
+    "company": null,
+    "location": null
+  },
+  "0de18f7a46b6a13987348d7314e5e9d3b252ae096729143207eb964450ba0ecb": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "f8183e3a8d0adbc74e48ffa3cd489c3738eafb916b6f1a8436b6847c37da0a52": {
+    "need": null,
+    "buying": true,
+    "inr": 48000,
+    "days": 21,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "200d5090e02298f4fd9d5b1f7f55a6c5dcba6ac61816ca5d7a781e32140b5ee3": {
+    "need": "SEO",
+    "buying": true,
+    "inr": 8000,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "dc7660059b4291ed15e61d8ad5ef884d6fccf6b567c0e91c94ca2b5cb359d653": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "d531310d4c5c9c4475fb9d4c8c50969330e6679d45dcf256539b1e42e86f1519": {
+    "need": "website",
+    "buying": true,
+    "inr": 90000,
+    "days": null,
+    "decision_maker": false,
+    "company": null,
+    "location": null
+  },
+  "f81adb0173b4980e95ebb30451287610fb4a0ae79a8cc8e4a8aac4076879c265": {
+    "need": "chatbot",
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "14150b8456f0fe8d3e5571bfd6a0618a2acdffed259ae463b5631b12174d948c": {
+    "need": "website",
+    "buying": true,
+    "inr": 50000,
+    "days": 10,
+    "decision_maker": true,
+    "company": "Peak Books",
+    "location": "Tuni"
+  },
+  "19a58c0fc70b1bbda6535eef267fe81f03e36f0e0faeecefc969b780f87f43ff": {
+    "need": "website",
+    "buying": true,
+    "inr": 80000,
+    "days": 14,
+    "decision_maker": true,
+    "company": "Coral Studio",
+    "location": "Vizag"
+  },
+  "7ecb0a69f9f3e791c96865f939f172516fd1bd430a628d8e98dce0cd3419b6b7": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "376cdf3aefdc81a7ff687f25301ff6a0bd7824d1192896d89413c0f4bafdd1e7": {
+    "need": null,
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "1fd0d05ebf5b3138213dfd9b6bce6e4ce438097798139f414fb2cfe39f28c910": {
+    "need": "CRM",
+    "buying": true,
+    "inr": 95000,
+    "days": 10,
+    "decision_maker": true,
+    "company": "Kite Labs",
+    "location": "Chennai"
+  },
+  "f30fdd3478eea70592f1fc6b284531ddba859c808df55c2194eb8f365372054f": {
+    "need": "mobile app",
+    "buying": true,
+    "inr": 120000,
+    "days": 28,
+    "decision_maker": true,
+    "company": "Cedar Arts",
+    "location": "Tuni"
+  },
+  "f1f05c18864e60c37d4abe51481d78599dda63be066fd73bdb6367959016a0fe": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": 60000,
+    "days": 15,
+    "decision_maker": true,
+    "company": "Cloud Clinic",
+    "location": "Pune"
+  },
+  "a89092802fe126e69232e471edc9192b70223571ea4d134c1af917e2c763d1e3": {
+    "need": "SEO",
+    "buying": true,
+    "inr": 35000,
+    "days": 7,
+    "decision_maker": true,
+    "company": null,
+    "location": "Mumbai"
+  },
+  "ca99e40f837ac8c066244ec5ece8a9433932735b84bc2c672af047a6dcb662a3": {
+    "need": "automation",
+    "buying": true,
+    "inr": 200000,
+    "days": 21,
+    "decision_maker": true,
+    "company": "Orbit Foods",
+    "location": "Delhi"
+  },
+  "0297f60ad9c6e64e27a6820fae609dfead34bfec29e9feefd8cdbdb8c9d986bc": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": "Kakinada"
+  },
+  "ee0dfd5dfa39b9114ef8e2a45e8895aa114182b1517467437cfc7b7ad2555512": {
+    "need": "CRM",
+    "buying": true,
+    "inr": 50000,
+    "days": null,
+    "decision_maker": false,
+    "company": null,
+    "location": null
+  },
+  "7445da5e6e1d42f3b844c9ba633b886cd3e1594598dc57a21b5796aadd1cbd49": {
+    "need": "mobile app",
+    "buying": true,
+    "inr": null,
+    "days": 90,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "3162a90226c3774dcc6bfe18e1b3bdbc945c052b7e5a63ab7e76a41b1bb71476": {
+    "need": "SEO",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": true,
+    "company": "Harbor Press",
+    "location": null
+  },
+  "b319e0fd05122f8402c2e14d3d033ef33536527f9906487f521f74c146d51246": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "d7cc0db05ac8217fe8f1dc3b09a8a60d8e19d4ff70b060d9c3cccbe6d073abaf": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "e30f353961b16a78cfb6dbf609b2c57128e144596755520328f67c2ba379ce5e": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "96225b9e698166663a69dbfcd2e46250dad89a605e1cce26e155f08fa67817cc": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "1da1e1ca39a5ea81e9cab1059ba6d13e430840fcb31015a4688bb52f8850de9a": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "3312b21416824117301ec3fe880c17152a433650d5e41f5f7431f3075be8b424": {
+    "need": "CRM",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "ac847d75286483cce0d69c33f5780ca036a43e547b3b67cd9cc591722ac07611": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "6c5abe354f655a1e149c1f129f588b5eb4aee6a4a08b3d6fdcb56eb1757afa44": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "52d00e82fa93e8d1d10907d6d17c0945530fb0f6a33454c15bd87dc195661070": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "2333973d50b93f1d33db61329acef9b3a95c610ff3430fa1d2a5e34f60dc988e": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "a7f115d3d842f0281c899e81c406a71143fa8cefec9e4f53c78cc4fe7cbe94ba": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": 28,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "68a11c8895b3333d76576d3265e930abb511717236c86011a6ac0c71ad106c53": {
+    "need": null,
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "fb33b04ea1345004e760e08583dcafbc4d878d8517e7b17ee5e678bb51f80a6e": {
+    "need": "website",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "1fda52adf2d82920d3abaa67a41c8d73acd440701fb28c74a0775354808d008d": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "dfb5a1a652ddab2ca4a60bef475c9d184073b18ff82af0fadc448e4663b7f30b": {
+    "need": "website",
+    "buying": true,
+    "inr": 45000,
+    "days": 12,
+    "decision_maker": true,
+    "company": null,
+    "location": null
+  },
+  "22420bb4f2c6726136e428423e6528f30cf07f5b8d9250f3ae70cd66d61d839b": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "5705be07bebbe5819128da4bb3c78b95ec148cb863eaadfc21d0c582104889e3": {
+    "need": "website",
+    "buying": true,
+    "inr": 65000,
+    "days": 20,
+    "decision_maker": true,
+    "company": null,
+    "location": null
+  },
+  "c7d31c60222c92597b7ca7c8f59d274e98400b5654fc730a7faa050fb8177309": {
+    "need": "automation",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "f45613c79c90721b719adbac5cb87efe0c0f01cd6164464f30894876e9f0b37e": {
+    "need": null,
+    "buying": true,
+    "inr": 48000,
+    "days": 21,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "e9f5ded4fe5a22795ca7e81d2e7392e01a51e9baec65ce786a3fd6c41872402d": {
+    "need": "SEO",
+    "buying": true,
+    "inr": 8000,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "d9244d51290288c915afb2808053c042cd9e1db068abbbc0c0234b6284695428": {
+    "need": "chatbot",
+    "buying": true,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "1c04d00769c093712207971dc7de6129680c3e34ec534c77be3ff3ff772624ed": {
+    "need": "website",
+    "buying": true,
+    "inr": 90000,
+    "days": null,
+    "decision_maker": false,
+    "company": null,
+    "location": null
+  },
+  "aeee419d15f28dca757709a49abd7426c172668ba4810644f4e28a42cb5e9281": {
+    "need": "chatbot",
+    "buying": false,
+    "inr": null,
+    "days": null,
+    "decision_maker": null,
+    "company": null,
+    "location": null
+  },
+  "87ef3b68ded07334ac0451b158a140651fa9fba2e37dadd3e171d9b54feba420": {
+    "need": "website",
+    "buying": true,
+    "inr": 50000,
+    "days": 10,
+    "decision_maker": true,
+    "company": "Peak Books",
+    "location": "Tuni"
+  }
+}
